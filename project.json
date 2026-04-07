@@ -1,0 +1,23 @@
+{
+  "overview": "A luxury restaurant website for Non-VEG Dawat Restaurant featuring a stunning 3D animated hero, elegant gold-and-black design, and a full menu with hover effects.",
+  "features": [
+    "3D rotating food animation on hero section",
+    "Full menu with 25 items in 5 categories and prices",
+    "Luxury black/gold/dark red/cream color scheme",
+    "2D hover animations on menu cards and buttons",
+    "Smooth page transitions",
+    "Fixed navigation header",
+    "Responsive layout for all screen sizes"
+  ],
+  "category": "restaurant-hospitality",
+  "tags": [
+    "restaurant",
+    "luxury",
+    "menu",
+    "3d-animation",
+    "non-veg",
+    "food",
+    "indian-cuisine"
+  ],
+  "last_updated": "2026-04-07T19:48:10.548Z"
+}
